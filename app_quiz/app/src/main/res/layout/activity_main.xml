@@ -8,17 +8,20 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
+        android:background="#FCE4EC"
         android:padding="16dp">
 
         <EditText
             android:id="@+id/etName"
             android:layout_width="match_parent"
             android:layout_height="48dp"
+            android:backgroundTint="#E91E63"
             android:hint="Student Name"/>
 
         <EditText
             android:id="@+id/etRoll"
             android:layout_width="match_parent"
+            android:backgroundTint="#E91E63"
             android:layout_height="48dp"
             android:hint="Roll Number"
             android:layout_marginTop="8dp"/>
@@ -26,6 +29,7 @@
         <EditText
             android:id="@+id/etTitle"
             android:layout_width="match_parent"
+            android:backgroundTint="#E91E63"
             android:layout_height="48dp"
             android:hint="Complaint Title"
             android:layout_marginTop="8dp"/>
@@ -46,6 +50,7 @@
             android:id="@+id/etDescription"
             android:layout_width="match_parent"
             android:layout_height="100dp"
+            android:backgroundTint="#E91E63"
             android:hint="Complaint Description"
             android:gravity="top"
             android:layout_marginTop="8dp"/>
@@ -54,6 +59,8 @@
             android:id="@+id/btnSubmit"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:backgroundTint="#E91E63"
+            android:textColor="#FFFFFF"
             android:text="Submit Complaint"
             android:layout_marginTop="10dp"/>
 
